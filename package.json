@@ -90,7 +90,7 @@
     "@types/vscode": "^1.87.0",
     "@vscode/test-cli": "^0.0.15",
     "@vscode/test-electron": "^2.5.2",
-    "@vscode/vsce": "^3.3.2",
+    "@vscode/vsce": "^4.1.1",
     "dotenv": "^16.4.5",
     "eslint": "^8.56.0",
     "expect": "^30.4.1",
